@@ -1,0 +1,103 @@
+.auth-card {
+    background-color: #f8fafc;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+.auth-body {
+    background: #4267B2;
+    padding: 40px;
+    border-radius: 20px;
+}
+.sec-title {
+    text-align: center;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+}
+.btn-a {
+    background-color: #1e3a8a;
+    color: white !important;
+    font-weight: 700;
+    flex: 1;
+    border-radius: 10px;
+}
+.btn-b {
+    background-color: #f1f5f9;
+    color: #64748b !important;
+    font-weight: 600;
+    flex: 1;
+    border-radius: 10px;
+}
+.social-login {
+    display: flex;
+    gap: 15px;
+}
+.social-login button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    background: #4267B2;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+.social-login button:hover {
+    background-color: black;
+    border-color: #cbd5e1;
+}
+.bi-google { color: #db4437; }
+.bi-facebook { color: #4267B2; }
+.divider {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background-color: #fcfcfc;
+}
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #f59e0b; 
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.btn-login:hover {
+    background-color: #d97706;
+    transform: translateY(-2px);
+}
+.para-login {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+.par-log {
+    color: #1e3a8a;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    margin-left: 5px;
+}
+.par-log:hover {
+    color: #f59e0b;
+}
+
+
+
+

@@ -1,0 +1,104 @@
+.about-sec {
+    background-color: #ffffff;
+}
+.sec-head {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1e3a8a; 
+    margin-bottom: 50px;
+    position: relative;
+}
+.about-side-img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+.about-side-img:hover {
+    transform: scale(1.03);
+}
+.about-text-para {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #475569;
+    font-weight: 500;
+    text-align: justify;
+}
+.gettouch-sec {
+    background-color: #f8fafc;
+}
+.sect-tit {
+    text-align: center;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 40px;
+}
+.contact-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+}
+.get-title {
+    color: #1e3a8a;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.btn-send {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    width: 100%;
+    transition: 0.3s;
+}
+.btn-send:hover {
+    background-color: #1e40af;
+}
+.map-card {
+    border-radius: 15px;
+    overflow: hidden;
+    min-height: 400px;
+}
+.social-contact-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.contact-btn:hover {
+    transform: translateY(-5px);
+    color: white;
+}
+.form-label {
+    color: #1e3a8a;
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .about-side-img {
+        height: auto;
+    }
+    .social-contact-box {
+        justify-content: center;
+    }
+}
+
+
+
+
+
+

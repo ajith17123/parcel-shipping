@@ -1,0 +1,72 @@
+.book-track-sec {
+    background-color: #0f172a; 
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+.booking-card, .tracking-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 1.5rem !important; 
+    height: 100%;
+    transition: 0.3s ease;
+}
+.booking-card:hover, .tracking-card:hover {
+    transform: translateY(-5px);
+}
+.sec-head {
+    color: #1e3a8a;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.sub-head {
+    color: #64748b;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+.form-select, .form-control {
+    border: 2px solid #e2e8f0;
+    padding: 12px;
+    border-radius: 0.8rem; 
+    transition: 0.3s;
+}
+.divider-text {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    font-weight: 700;
+    margin: 20px 0;
+}
+.btn-book {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 1.5rem; 
+    transition: 0.3s;
+}
+.btn-book:hover {
+    background-color: #1e40af;
+    letter-spacing: 1px;
+}
+.btn-track {
+    background-color: #f59e0b; 
+    color: #0f172a;
+    border: none;
+    padding: 15px;
+    border-radius: 1.5rem;
+    transition: 0.3s;
+}
+.btn-track:hover {
+    background-color: #d97706;
+    transform: scale(1.02);
+}
+.form-label {
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+
+
+
+
+
